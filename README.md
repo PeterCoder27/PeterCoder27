@@ -37,7 +37,7 @@
 </picture>
 
 <p align="center">
-  <img alt="Mi racha de días programando" height="165" src="https://streak-stats.demolab.com?user=PeterCoder27&locale=es&background=0B1020&border=1A2233&stroke=1A2233&ring=1E90FF&fire=FF3D4A&currStreakNum=F4F6FA&sideNums=F4F6FA&currStreakLabel=1E90FF&sideLabels=8B95A7&dates=8B95A7&border_radius=16">
+  <img alt="Mi racha de días programando" height="165" src="https://streak-stats.demolab.com?user=PeterCoder27&locale=es&background=0B1020&border=1A2233&stroke=1A2233&ring=1E90FF&fire=FF3D4A&currStreakNum=F4F6FA&sideNums=F4F6FA&currStreakLabel=1E90FF&sideLabels=8B95A7&dates=8B95A7&border_radius=16&v=2">
   <img alt="Los lenguajes que más uso" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PeterCoder27&layout=compact&locale=es&langs_count=6&bg_color=0B1020&title_color=1E90FF&text_color=F4F6FA&border_color=1A2233&border_radius=16&custom_title=Lenguajes%20que%20m%C3%A1s%20uso">
 </p>
 
